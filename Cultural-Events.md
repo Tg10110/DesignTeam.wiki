@@ -1,1 +1,7 @@
-has subpages with the content for all events
+# Sarasvati Pooja
+
+### TEXT BLURB IN ENGLISH
+
+### TEXT BLURB IN SINHALA
+
+### TEXT BLURB IN TAMIL
